@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Knowledge AI – Intelligent Document Assistant
 
 An AI-powered document assistant built with **Python**, **FastAPI**, and **Google Gemini** that lets users upload PDF documents, chunk and index their content, and ask natural-language questions grounded in the uploaded files.
@@ -72,3 +73,6 @@ uvicorn app.main:app --reload
 ```
 
 Open `http://127.0.0.1:8000/docs` in your browser to test `/upload` and `/chat`.
+=======
+# Smart-Knowledge-AI
+>>>>>>> 38188d352f72eed8b836cda0652b3e8a0a2acac7
